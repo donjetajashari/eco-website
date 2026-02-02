@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  :root {
+    --green-dark: #1b5e20;
+    --green-main: #2e7d32;
+    --green-soft: #e8f5e9;
+    --accent: #ffeb3b;
+  }
+  
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f7fbf7;
+    color: #222;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: linear-gradient(to right, var(--green-dark), var(--green-main));
+    position: sticky;
+    top: 0;
+  }
+  
+  .logo {
+    color: white;
+    font-size: 28px;
+  }
+  
+  .navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  
+  .navbar nav a:hover,
+  .navbar nav a.active {
+    color: var(--accent);
+  }
+  
+  .hero {
+    height: 75vh;
+    background: url("../images/green-forest.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .tips-hero {
+    background: url("../images/globe.jpg") center/cover no-repeat;
+  }
+  
+  .small-hero {
+    height: 50vh;
+  }
+  
+  .hero-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 45px 60px;
+    border-radius: 18px;
+    text-align: center;
+    color: white;
+    max-width: 600px;
+  }
+  
+  .hero-overlay h2 {
+    font-size: 40px;
+  }
+  
+  .section,
+  .tips-section,
+  .eco-table {
+    padding: 80px 90px;
+  }
+  
+  .section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 32px;
+  }
+  
+  .section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+  }
+  
+  .section img {
+    width: 340px;
+    border-radius: 18px;
+  }
+  
+
+  .cards {
+    justify-content: center;
+    background: var(--green-soft);
+  }
+  
+
+  .tips-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  /* TIP CARD */
+  .tip-card {
+    width: 280px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+  }
+  
+  .tip-card:hover {
+    transform: translateY(-14px);
+  }
+  
+  .tip-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+  }
+  
+  .tip-card h3 {
+    padding: 14px;
+  }
+  
+  .tip-card p {
+    padding: 0 14px 18px;
+  }
+  
+
+  .eco-table table {
+    margin: auto;
+    width: 70%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  
+  .eco-table th {
+    background: var(--green-main);
+    color: white;
+  }
+  
+  .eco-table th,
+  .eco-table td {
+    padding: 14px;
+    border: 1px solid #ddd;
+  }
+  
+  .contact-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+  }
+  
+  .contact-info a {
+    color: var(--green-main);
+  }
+  
+  .contact-info a:hover {
+    text-decoration: underline;
+  }
+  
+ 
+  footer {
+    text-align: center;
+    background: linear-gradient(to right, var(--green-dark), var(--green-main));
+    color: white;
+    padding: 18px;
+  }
+  .main-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+  }
+  
+  .text-block {
+    max-width: 500px;
+  }
+  
+  .image-block img {
+    width: 340px;
+    border-radius: 18px;
+  }
+  
+  .cards-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px;
+    background: var(--green-soft);
+  }
+  
+  .site-footer {
+    text-align: center;
+    background: linear-gradient(to right, var(--green-dark), var(--green-main));
+    color: white;
+    padding: 18px;
+  }
+
+.features-section {
+    background: #ffffff;
+    padding: 100px 90px;
+  }
+  
+  .features-grid {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 50px;
+  }
+  
+  .feature-box {
+    background: #f7fbf7;
+    border-radius: 22px;
+    padding: 35px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+  }
+  
+  .feature-box:hover {
+    transform: translateY(-10px);
+  }
+  
+  .feature-box h3 {
+    margin-bottom: 12px;
+    font-size: 22px;
+    color: var(--green-dark);
+  }
+  
+  .impact-section {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    background: linear-gradient(to right, var(--green-main), var(--green-dark));
+    color: white;
+    padding: 80px 40px;
+  }
+  
+  .impact-box {
+    text-align: center;
+  }
+  
+  .impact-box h2 {
+    font-size: 44px;
+  }
+  
+  .cta-section {
+    background: var(--green-soft);
+    padding: 90px;
+    text-align: center;
+  }
+  
+  .cta-section h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+  }
+  
+  .cta-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 36px;
+    background: var(--green-main);
+    color: white;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .cta-btn:hover {
+    background: var(--green-dark);
+  }
+  
+
+  .testimonials {
+    background: #ffffff;
+    padding: 100px 90px;
+  }
+  
+  .testimonial-grid {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 50px;
+  }
+  
+  .testimonial {
+    width: 300px;
+    background: #f7fbf7;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+  }
+  
+  .testimonial span {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--green-dark);
+  }
+
+
+.main-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 120px 90px;
+    background: linear-gradient(to right, #f7fbf7, #ffffff);
+  }
+  
+
+  .text-block {
+    background: white;
+    padding: 50px;
+    border-radius: 26px;
+    max-width: 520px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+  }
+  
+  .text-block h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+    color: var(--green-dark);
+  }
+  
+  .text-block p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+  }
+  
+
+  .image-block img {
+    width: 360px;
+    border-radius: 26px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+    transition: 0.4s ease;
+  }
+  
+  .image-block img:hover {
+    transform: scale(1.04);
+  }
+  
